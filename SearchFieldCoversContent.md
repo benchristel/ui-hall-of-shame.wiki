@@ -12,6 +12,14 @@ The absurd part is the claim that "the UI stays out of the way". The search fiel
 
 ## How to do it right
 
+### Visual Studio Code
+
 Visual Studio Code gets this right. There, when the search field is shown, extra padding gets added to the top of the content so you can scroll the first line out of the way of the search field.
 
 <img src="https://user-images.githubusercontent.com/693920/191588816-33289f84-206e-45d7-9d07-8c9e4e0e1c10.png" alt="screenshot of visual studio code" width="700px"/>
+
+### Firefox
+
+Firefox also gets this right, using a different design. Its search form is a full-width footer that sits below the page content.
+
+<p><img width="420" alt="Screen Shot 2022-09-21 at 12 07 13 PM" src="https://user-images.githubusercontent.com/693920/191589663-6972e3b5-171a-44e3-8715-4d48c57be897.png"></p>
