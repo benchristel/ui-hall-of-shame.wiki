@@ -15,3 +15,15 @@ This is obviously terrible from a UI discoverability perspective, but it also hu
 ## A better design
 
 The fix for this problem is trivial. Just show the controls all the time.
+
+## Update, 2023-10-16
+
+Since I originally wrote this page, Slack has ameliorated these issues. You can now click anywhere on the "Channels" heading to activate the dropdown, and there's no delay before the hover state.
+
+Unhovered:
+
+<img width="96" alt="Channels heading showing unhovered state" src="https://github.com/benchristel/ui-hall-of-shame/assets/693920/74cca08a-ab7b-4051-8358-85a7f2ccdc44">
+
+Hovered:
+
+<img width="105" alt="Channels heading showing hover state. A caret indicates that clicking will open a dropdown." src="https://github.com/benchristel/ui-hall-of-shame/assets/693920/c9fe35a0-d9ce-4e29-a8dc-c3219c44c750">
