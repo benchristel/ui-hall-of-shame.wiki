@@ -1,4 +1,4 @@
-This is an extremely common antipattern. Here, I'm going to pick on iTerm2, which is usually very good, but in this case exemplifies not only the antipattern but also the absurd marketing copy that often accompanies such things.
+This is an extremely common antipattern. Here, I'm going to pick on iTerm2, which is generally very good, but in this case exemplifies not only the antipattern but also the absurd marketing copy that often accompanies such things.
 
 Here's a screenshot from iTerm2's website:
 
@@ -8,13 +8,13 @@ The copy reads, in part:
 
 > iTerm2 comes with a robust find-on-page feature. The UI stays out of the way...
 
-The absurd part is the claim that "the UI stays out of the way". The search field is _in_ the way—covering the very content you want to search—and there is no way to move it _out_ of the way. Admittedly, this is rarely an issue in practice, since you can usually scroll so the content you want to see is not behind the search field. However, that doesn't work if the content you care about appears on the first line of output, since there's no way to scroll above that.
+No, the UI does not "stay out of the way." The search field is _in_ the way—covering the very content you want to search—and there is no way to move it _out_ of the way. Admittedly, this is rarely an issue in practice, since you can _usually_ scroll so the content you want to see is not behind the search field. However, that doesn't work if the content you care about appears on the first line of output, since there's no way to scroll above that.
 
 ## How to do it right
 
 ### Visual Studio Code
 
-Visual Studio Code gets this right. There, when the search field is shown, extra padding gets added to the top of the content so you can scroll the first line out of the way of the search field.
+Visual Studio Code gets this right. When the search field is shown, extra padding gets added to the top of the content so you can scroll the first line out of the way of the search field.
 
 <img src="https://user-images.githubusercontent.com/693920/191588816-33289f84-206e-45d7-9d07-8c9e4e0e1c10.png" alt="screenshot of visual studio code" width="700px"/>
 
